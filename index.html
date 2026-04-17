@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Meal Finder</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>🍔 Meal Finder</h1>
+</header>
+
+<section class="search-section">
+  <input id="searchInput" type="text" placeholder="Search meals like chicken, pasta...">
+  <button id="searchBtn">Search</button>
+  <button id="favBtn">Favourites ❤️</button>
+</section>
+
+<h2 class="section-title">🔎 Search Results</h2>
+<div id="meals" class="meals-container"></div>
+
+
+
+<h2 class="section-title">🍽️ Explore Random Meals</h2>
+<div id="randomMeals" class="meals-container"></div>
+
+
+
+<!-- Popup -->
+<div id="mealPopup" class="popup hidden">
+  <div class="popup-content">
+    <span id="closePopup">✖</span>
+    <div id="mealDetails"></div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
